@@ -1,52 +1,75 @@
 <div style="max-width:880px;margin:0 auto;padding:8px 4px 24px;color:#2b2b2b;font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif;line-height:1.65">
 <div style="font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:#017E84;font-weight:600">Odoo &#183; Website / eCommerce</div>
-<div style="font-size:38px;line-height:1.2;margin:10px 0 14px;font-weight:700">Minimum Order Quantity &amp; Purchase Steps</div>
-<div style="font-size:18px;color:#6b6b6b;margin:0 0 20px;max-width:660px">Sell by the box, the pallet or the quarter kilo. A customer who types one unit of a product that ships in boxes of six is a support ticket; the shop should not accept the order in the first place.</div>
-<div style="font-size:22px;font-weight:700;margin:36px 0 10px">What it looks like</div>
-<div style="margin:0 0 8px"><img src="screenshot_1.png" class="img img-fluid" alt="Screenshot 1" style="border:1px solid #e7e3e5;border-radius:10px;display:block;width:100%"><div style="font-size:13px;color:#6b6b6b;margin-top:8px">The product page states the minimum and the multiple before the customer types a number.</div></div>
-<div style="margin:0 0 8px"><img src="screenshot_2.png" class="img img-fluid" alt="Screenshot 2" style="border:1px solid #e7e3e5;border-radius:10px;display:block;width:100%"><div style="font-size:13px;color:#6b6b6b;margin-top:8px">In the cart the line is already six: the minimum is applied before the customer can checkout.</div></div>
+<h2 style="font-size:34px;line-height:1.2;margin:8px 0 10px;font-weight:700">Minimum Order Quantity &amp; Purchase Steps</h2>
+<h3 style="font-size:18px;font-weight:400;color:#555;margin:0 0 18px">Sell by the box, the pallet or the quarter kilo: enforce minimum order quantities and purchase quantity steps on your Odoo website shop.</h3>
+<p style="font-size:14px;color:#3f3f3f;margin:8px 0">A customer who types one unit of a product that only ships in boxes of six creates work for your team and a support ticket for them. This Odoo module sets a minimum order quantity and a quantity step on products, variants and product categories, then applies the same rule on the product page, on both cart routes, in the cart and before the checkout can continue. A shop that configures no rule is left completely unchanged.</p>
 
-<div style="margin:0 0 4px"><span style="display:inline-block;font-size:12.5px;padding:5px 12px;border-radius:999px;background:#faf7f8;border:1px solid #e7e3e5;color:#524a4f;margin:0 8px 8px 0;white-space:nowrap">website_sale only</span><span style="display:inline-block;font-size:12.5px;padding:5px 12px;border-radius:999px;background:#faf7f8;border:1px solid #e7e3e5;color:#524a4f;margin:0 8px 8px 0;white-space:nowrap">Product &#183; category &#183; variant</span><span style="display:inline-block;font-size:12.5px;padding:5px 12px;border-radius:999px;background:#faf7f8;border:1px solid #e7e3e5;color:#524a4f;margin:0 8px 8px 0;white-space:nowrap">OPL-1</span></div>
+<div style="margin:14px 0 4px"><span style="display:inline-block;font-size:12.5px;padding:5px 12px;border-radius:999px;background:#faf7f8;border:1px solid #e7e3e5;color:#524a4f;margin:0 8px 8px 0;white-space:nowrap">website_sale only</span><span style="display:inline-block;font-size:12.5px;padding:5px 12px;border-radius:999px;background:#faf7f8;border:1px solid #e7e3e5;color:#524a4f;margin:0 8px 8px 0;white-space:nowrap">Product &#183; variant &#183; category</span><span style="display:inline-block;font-size:12.5px;padding:5px 12px;border-radius:999px;background:#faf7f8;border:1px solid #e7e3e5;color:#524a4f;margin:0 8px 8px 0;white-space:nowrap">OPL-1</span></div>
 
-<div style="display:flex;flex-wrap:wrap;gap:16px;margin:36px 0 8px">
-<div style="flex:1 1 220px;min-width:200px;border:1px solid #e7e3e5;border-radius:10px;padding:20px;background:#fff"><div style="font-size:15px;font-weight:600;margin:0 0 6px">A minimum, a step, or both</div><div style="font-size:13.5px;color:#6b6b6b">"At least six" and "in sixes" are different rules. Set one, the other, or the two together, per product or per category.</div></div>
-<div style="flex:1 1 220px;min-width:200px;border:1px solid #e7e3e5;border-radius:10px;padding:20px;background:#fff"><div style="font-size:15px;font-weight:600;margin:0 0 6px">Enforced on the server</div><div style="font-size:13.5px;color:#6b6b6b">The product page, the cart and the checkout all read the same rule. Editing the HTML, or posting the form by hand, changes nothing.</div></div>
-<div style="flex:1 1 220px;min-width:200px;border:1px solid #e7e3e5;border-radius:10px;padding:20px;background:#fff"><div style="font-size:15px;font-weight:600;margin:0 0 6px">Decimal steps that stay decimal</div><div style="font-size:13.5px;color:#6b6b6b">0.25 kg three times is 0.75 kg in the cart and in the database, not 0.7500000000000001.</div></div>
+<div style="display:flex;flex-wrap:wrap;gap:16px;margin:28px 0 8px">
+<div style="flex:1 1 220px;min-width:200px;border:1px solid #e7e3e5;border-radius:10px;padding:18px;background:#fff"><div style="font-size:15px;font-weight:600;margin:0 0 6px">A minimum, a step, or both</div><div style="font-size:13.5px;color:#6b6b6b">"At least six" and "in sixes" are separate rules. Set one, the other, or both, per product, variant or category.</div></div>
+<div style="flex:1 1 220px;min-width:200px;border:1px solid #e7e3e5;border-radius:10px;padding:18px;background:#fff"><div style="font-size:15px;font-weight:600;margin:0 0 6px">Enforced on the server</div><div style="font-size:13.5px;color:#6b6b6b">The product page, both cart routes, the cart and the checkout all read the same rule. Editing the HTML or posting the form by hand changes nothing.</div></div>
+<div style="flex:1 1 220px;min-width:200px;border:1px solid #e7e3e5;border-radius:10px;padding:18px;background:#fff"><div style="font-size:15px;font-weight:600;margin:0 0 6px">Decimal steps stay decimal</div><div style="font-size:13.5px;color:#6b6b6b">0.25 kg three times is 0.75 kg in the cart and in the database, not 0.7500000000000001.</div></div>
 </div>
 
-<div style="font-size:22px;font-weight:700;margin:52px 0 4px">How a rule is written</div>
-<div style="font-size:14px;color:#3f3f3f;margin-top:10px">Two numbers, on the product form under <em>Sales &#8250; Website Ordering Rules</em>:</div>
-<table style="width:100%;border-collapse:collapse;font-size:14px;margin-top:10px"><tbody>
-<tr><td style="padding:10px 12px;border-bottom:1px solid #e7e3e5;background:#faf7f8;font-weight:600;color:#524a4f;width:34%">Minimum Order Quantity</td><td style="padding:10px 12px;border-bottom:1px solid #e7e3e5">The smallest quantity a customer may put in the cart. <strong>0</strong> means "no minimum here" and passes the question to the product's public category.</td></tr>
-<tr><td style="padding:10px 12px;border-bottom:1px solid #e7e3e5;background:#faf7f8;font-weight:600;color:#524a4f;width:34%">Quantity Step</td><td style="padding:10px 12px;border-bottom:1px solid #e7e3e5">Quantities are sold in multiples of this number; anything in between is rounded <strong>up</strong> to the next multiple. <strong>0</strong> means no grid, and inherits the category's step first.</td></tr>
-</tbody></table>
-<div style="font-size:14px;color:#3f3f3f;margin-top:14px">The same two fields exist on <em>Website &#8250; Configuration &#8250; Product Categories</em>, and on each variant. Precedence is the same everywhere: the variant's own value, then the product's, then the category's, then the category's parents.</div>
+<h3 style="font-size:22px;font-weight:700;margin:36px 0 10px">Screenshots</h3>
+<figure style="margin:0 0 16px">
+<img src="screenshot_1.png" alt="Minimum order quantity and step shown on the Odoo product page" style="display:block;width:100%;border:1px solid #e7e3e5;border-radius:10px">
+<figcaption style="font-size:13px;color:#6b6b6b;margin-top:8px">The product page states the minimum and the multiple before the customer types a number.</figcaption>
+</figure>
+<figure style="margin:0 0 16px">
+<img src="screenshot_2.png" alt="Cart line snapped to the minimum order quantity" style="display:block;width:100%;border:1px solid #e7e3e5;border-radius:10px">
+<figcaption style="font-size:13px;color:#6b6b6b;margin-top:8px">In the cart the line is already six: the minimum is applied before the customer can reach checkout.</figcaption>
+</figure>
 
-<div style="font-size:22px;font-weight:700;margin:52px 0 4px">What the customer sees</div>
-<div style="display:flex;flex-wrap:wrap;gap:0 28px;margin-top:6px">
-<div style="flex:1 1 300px;min-width:260px;font-size:14px;padding:8px 0"><span style="color:#017E84;font-weight:700;margin-right:9px">&#10003;</span>The quantity input starts at the smallest allowed quantity and steps by the step, so the minus button never offers a number the shop will refuse</div>
-<div style="flex:1 1 300px;min-width:260px;font-size:14px;padding:8px 0"><span style="color:#017E84;font-weight:700;margin-right:9px">&#10003;</span>A sentence under the input states the rule ("Minimum order: 6, sold in multiples of 2"), or the site's own wording, per website and translatable</div>
-<div style="flex:1 1 300px;min-width:260px;font-size:14px;padding:8px 0"><span style="color:#017E84;font-weight:700;margin-right:9px">&#10003;</span>A quantity typed below the minimum, or between two steps, is raised and the customer is told what was ordered instead</div>
-<div style="flex:1 1 300px;min-width:260px;font-size:14px;padding:8px 0"><span style="color:#017E84;font-weight:700;margin-right:9px">&#10003;</span>Editing the quantity in the cart follows the same rule, once per line</div>
-<div style="flex:1 1 300px;min-width:260px;font-size:14px;padding:8px 0"><span style="color:#017E84;font-weight:700;margin-right:9px">&#10003;</span>The checkout refuses a cart that still holds a line below the rule, instead of taking money for an order that cannot be picked</div>
-<div style="flex:1 1 300px;min-width:260px;font-size:14px;padding:8px 0"><span style="color:#017E84;font-weight:700;margin-right:9px">&#10003;</span>Removing a line is always allowed: the minimum applies to what is bought, not to what is deleted</div>
+<h3 style="font-size:22px;font-weight:700;margin:36px 0 10px">Key Features</h3>
+<ul style="list-style:none;padding:0;margin:6px 0;font-size:14px">
+<li style="padding:6px 0"><span style="color:#017E84;font-weight:700;margin-right:8px">&#10003;</span><strong>Minimum order quantity and quantity step.</strong> Two separate fields on the product form under <em>Sales &#8250; Website Ordering Rules</em>, plus the same fields on public product categories and as per-variant overrides.</li>
+<li style="padding:6px 0"><span style="color:#017E84;font-weight:700;margin-right:8px">&#10003;</span><strong>Clear inheritance.</strong> A variant's own value wins over the product, which wins over its public category (nearest category first, then parent categories). Minimum and step resolve independently, and 0 means "inherit the next level".</li>
+<li style="padding:6px 0"><span style="color:#017E84;font-weight:700;margin-right:8px">&#10003;</span><strong>Product page guidance.</strong> The quantity input receives the minimum, the step and a default value equal to the smallest allowed quantity; a short note under the input states the rule so the customer knows it before typing.</li>
+<li style="padding:6px 0"><span style="color:#017E84;font-weight:700;margin-right:8px">&#10003;</span><strong>Your own wording per website.</strong> The note is a translatable sentence on the website form with {min} and {step} placeholders, or the site's own free text. Built-in defaults cover minimum only, step only, or both.</li>
+<li style="padding:6px 0"><span style="color:#017E84;font-weight:700;margin-right:8px">&#10003;</span><strong>Always round up, never down.</strong> An off-grid quantity, or one below the minimum, is raised to the next valid value. 0.3 kg of a product sold in quarters becomes 0.5 kg, never 0.25.</li>
+<li style="padding:6px 0"><span style="color:#017E84;font-weight:700;margin-right:8px">&#10003;</span><strong>Fractional quantities survive the cart routes.</strong> Both add-to-cart and update-cart routes keep the decimal the customer typed — including combo items, optional products and custom attributes — even though the core cart route normally converts the quantity to a whole number.</li>
+<li style="padding:6px 0"><span style="color:#017E84;font-weight:700;margin-right:8px">&#10003;</span><strong>Customer is told what changed.</strong> When a quantity is adjusted, the cart response carries a message naming the product, the requested quantity and the quantity actually ordered.</li>
+<li style="padding:6px 0"><span style="color:#017E84;font-weight:700;margin-right:8px">&#10003;</span><strong>Checkout waits for a valid cart.</strong> A cart holding a line below its minimum or off its step is refused at checkout with a message naming each offending product and rule, instead of taking an order that cannot be picked.</li>
+<li style="padding:6px 0"><span style="color:#017E84;font-weight:700;margin-right:8px">&#10003;</span><strong>Removal is always allowed.</strong> A quantity of zero or less is never lifted back to the minimum, so a customer can always delete a line. Backend quotations are left to the salesperson, and a shop with no rules gets no rounding, no message and no extra queries.</li>
+</ul>
+
+<h3 style="font-size:22px;font-weight:700;margin:36px 0 10px">How It Works</h3>
+<ol style="font-size:14px;color:#3f3f3f;margin:8px 0 8px 20px;padding:0">
+<li style="padding:5px 0">Install the module. It only depends on <em>website_sale</em>.</li>
+<li style="padding:5px 0">On a product form, open <em>Sales &#8250; Website Ordering Rules</em> and enter a minimum order quantity, a quantity step, or both. Leave a field at 0 to inherit the category.</li>
+<li style="padding:5px 0">To share a rule across many products, set the two fields on a public product category under <em>Website &#8250; Configuration &#8250; Product Categories</em>. A variant's own value overrides its product.</li>
+<li style="padding:5px 0">Optionally write your own quantity note on the website form page <em>Ordering Rules</em>, using {min} and {step}.</li>
+<li style="padding:5px 0">Customers add and edit quantities on the product page or in the cart; the rule is applied up to the nearest valid quantity, and checkout waits until every line is valid.</li>
+</ol>
+
+<h3 style="font-size:22px;font-weight:700;margin:36px 0 10px">Frequently Asked Questions</h3>
+<div style="font-size:14px;color:#3f3f3f;margin:8px 0">
+<p style="margin:10px 0 2px"><strong>What is the difference between minimum order quantity and quantity step?</strong></p>
+<p style="margin:0 0 8px">The minimum is the smallest total quantity a customer may order. The step is the grid quantities must sit on. With a minimum of 6 and a step of 2 the allowed quantities are 6, 8, 10 and so on; with a step of 0.25 the shop sells in quarters of a unit.</p>
+<p style="margin:10px 0 2px"><strong>Can I set a minimum order quantity per product, variant or category in Odoo?</strong></p>
+<p style="margin:0 0 8px">Yes. The two fields exist on the product form, on public product categories and on the variant. A variant value overrides its product; a product value overrides its category; a category inherits from its nearest parent category that sets a value.</p>
+<p style="margin:10px 0 2px"><strong>Are decimal quantities such as 0.25 kg supported?</strong></p>
+<p style="margin:0 0 8px">Yes. Decimal steps are supported end to end: the product page input, the cart add and update routes, the cart line and the checkout check all keep fractional quantities. Results are snapped on the step grid and rounded to the unit-of-measure precision, so totals such as 0.75 stay exact.</p>
+<p style="margin:10px 0 2px"><strong>What happens if I change the rule while customers already have items in their carts?</strong></p>
+<p style="margin:0 0 8px">Existing cart lines are not rewritten: the customer keeps the quantity and price they already saw. The line is flagged, the checkout waits until the quantity is changed, and the next quantity update follows the new rule.</p>
+<p style="margin:10px 0 2px"><strong>Does the rule apply to orders created in the backend?</strong></p>
+<p style="margin:0 0 8px">No. The minimum and step rules apply to the website cart and its checkout. A quotation written by a salesperson in the backend is left untouched.</p>
 </div>
 
-<div style="font-size:22px;font-weight:700;margin:48px 0 4px">The edges, stated plainly</div>
-<table style="width:100%;border-collapse:collapse;font-size:14px;margin-top:10px"><tbody>
-<tr><td style="padding:10px 12px;border-bottom:1px solid #e7e3e5;background:#faf7f8;font-weight:600;color:#524a4f;width:34%">Rounding direction</td><td style="padding:10px 12px;border-bottom:1px solid #e7e3e5">Always up. A step is a packaging constraint, so 0.3 kg of a product sold in quarters is 0.5 kg; it is never silently reduced to 0.25.</td></tr>
-<tr><td style="padding:10px 12px;border-bottom:1px solid #e7e3e5;background:#faf7f8;font-weight:600;color:#524a4f;width:34%">Decimal steps</td><td style="padding:10px 12px;border-bottom:1px solid #e7e3e5">The result is rounded on the step's grid and then spelled at the product's unit-of-measure precision, so no floating-point noise reaches the cart or the database. The grid is the step, never "two decimals".</td></tr>
-<tr><td style="padding:10px 12px;border-bottom:1px solid #e7e3e5;background:#faf7f8;font-weight:600;color:#524a4f;width:34%">A rule changed later</td><td style="padding:10px 12px;border-bottom:1px solid #e7e3e5">Carts that already hold a line are not rewritten: the customer keeps the quantity and the price they saw. The line is flagged, the checkout waits, and the next quantity change follows the new rule.</td></tr>
-<tr><td style="padding:10px 12px;border-bottom:1px solid #e7e3e5;background:#faf7f8;font-weight:600;color:#524a4f;width:34%">Zero everywhere</td><td style="padding:10px 12px;border-bottom:1px solid #e7e3e5">A shop that sets no rule gets no change at all -- no rounding, no message, no extra query against the cart.</td></tr>
-<tr><td style="padding:10px 12px;border-bottom:1px solid #e7e3e5;background:#faf7f8;font-weight:600;color:#524a4f;width:34%">Backend orders</td><td style="padding:10px 12px;border-bottom:1px solid #e7e3e5">The rules apply to the website. A quotation written in the backend is left to the salesperson.</td></tr>
-</tbody></table>
+<h3 style="font-size:22px;font-weight:700;margin:36px 0 10px">Supported Editions</h3>
+<p style="font-size:14px;color:#3f3f3f;margin:8px 0">Community &amp; Enterprise &nbsp;|&nbsp; Odoo 20</p>
 
-<div style="font-size:22px;font-weight:700;margin:48px 0 4px">Technical details</div>
+<h3 style="font-size:22px;font-weight:700;margin:36px 0 10px">Technical Details</h3>
 <table style="width:100%;border-collapse:collapse;font-size:14px"><tbody>
-<tr><td style="padding:10px 12px;border-bottom:1px solid #e7e3e5;background:#faf7f8;font-weight:600;color:#524a4f;width:34%">Depends on</td><td style="padding:10px 12px;border-bottom:1px solid #e7e3e5">website_sale</td></tr>
-<tr><td style="padding:10px 12px;border-bottom:1px solid #e7e3e5;background:#faf7f8;font-weight:600;color:#524a4f;width:34%">License</td><td style="padding:10px 12px;border-bottom:1px solid #e7e3e5">OPL-1</td></tr>
-<tr><td style="padding:10px 12px;border-bottom:1px solid #e7e3e5;background:#faf7f8;font-weight:600;color:#524a4f;width:34%">Configure</td><td style="padding:10px 12px;border-bottom:1px solid #e7e3e5">Product form &#8250; Sales &#8250; Website Ordering Rules; or Website &#8250; Configuration &#8250; Product Categories; the site-wide sentence is in Website &#8250; Configuration &#8250; Settings &#8250; Ordering Rules</td></tr>
-<tr><td style="padding:10px 12px;border-bottom:1px solid #e7e3e5;background:#faf7f8;font-weight:600;color:#524a4f;width:34%">Install</td><td style="padding:10px 12px;border-bottom:1px solid #e7e3e5">Apps &#8594; Update Apps List &#8594; search &#8220;Minimum Order Quantity&#8221; &#8594; Install</td></tr>
+<tr><td style="padding:9px 11px;border-bottom:1px solid #e7e3e5;background:#faf7f8;font-weight:600;color:#524a4f;width:32%">Depends on</td><td style="padding:9px 11px;border-bottom:1px solid #e7e3e5">website_sale</td></tr>
+<tr><td style="padding:9px 11px;border-bottom:1px solid #e7e3e5;background:#faf7f8;font-weight:600;color:#524a4f">License</td><td style="padding:9px 11px;border-bottom:1px solid #e7e3e5">OPL-1</td></tr>
+<tr><td style="padding:9px 11px;border-bottom:1px solid #e7e3e5;background:#faf7f8;font-weight:600;color:#524a4f">Configure</td><td style="padding:9px 11px;border-bottom:1px solid #e7e3e5">Product form &#8250; Sales &#8250; Website Ordering Rules; Website &#8250; Configuration &#8250; Product Categories; website form &#8250; Ordering Rules</td></tr>
+<tr><td style="padding:9px 11px;border-bottom:1px solid #e7e3e5;background:#faf7f8;font-weight:600;color:#524a4f">Install</td><td style="padding:9px 11px;border-bottom:1px solid #e7e3e5">Apps &#8594; Update Apps List &#8594; search "Minimum Order Quantity" &#8594; Install</td></tr>
 </tbody></table>
-<div style="border-top:1px solid #e7e3e5;margin-top:44px;padding-top:14px;font-size:12.5px;color:#8a8189">website_sale_min_qty &#183; ModForge</div>
+
+<h3 style="font-size:22px;font-weight:700;margin:36px 0 10px">Support</h3>
+<p style="font-size:14px;color:#3f3f3f;margin:8px 0">Need help choosing your rules or setting up decimal steps? Contact us through the Support button on this page and we will help.</p>
+<div style="border-top:1px solid #e7e3e5;margin-top:32px;padding-top:12px;font-size:12.5px;color:#8a8189">website_sale_min_qty &#183; ModForge</div>
 </div>
