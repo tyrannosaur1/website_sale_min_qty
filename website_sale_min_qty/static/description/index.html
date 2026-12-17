@@ -24,7 +24,7 @@
 
 <h3 style="font-size:22px;font-weight:700;margin:36px 0 10px">Key Features</h3>
 <ul style="list-style:none;padding:0;margin:6px 0;font-size:14px">
-<li style="padding:6px 0"><span style="color:#017E84;font-weight:700;margin-right:8px">&#10003;</span><strong>Minimum order quantity and quantity step.</strong> Two separate fields on the product form under <em>Sales &#8250; Website Ordering Rules</em>, plus the same fields on public product categories and as per-variant overrides.</li>
+<li style="padding:6px 0"><span style="color:#017E84;font-weight:700;margin-right:8px">&#10003;</span><strong>Minimum order quantity and quantity step.</strong> Two separate fields on the product form under <em>Sales &#8250; Website Ordering Rules</em> &#8212; the minimum quantity (min qty) and the quantity step &#8212; plus the same fields on public product categories and as per-variant overrides.</li>
 <li style="padding:6px 0"><span style="color:#017E84;font-weight:700;margin-right:8px">&#10003;</span><strong>Clear inheritance.</strong> A variant's own value wins over the product, which wins over its public category (nearest category first, then parent categories). Minimum and step resolve independently, and 0 means "inherit the next level".</li>
 <li style="padding:6px 0"><span style="color:#017E84;font-weight:700;margin-right:8px">&#10003;</span><strong>Product page guidance.</strong> The quantity input receives the minimum, the step and a default value equal to the smallest allowed quantity; a short note under the input states the rule so the customer knows it before typing.</li>
 <li style="padding:6px 0"><span style="color:#017E84;font-weight:700;margin-right:8px">&#10003;</span><strong>Your own wording per website.</strong> The note is a translatable sentence on the website form with {min} and {step} placeholders, or the site's own free text. Built-in defaults cover minimum only, step only, or both.</li>
@@ -47,7 +47,7 @@
 <h3 style="font-size:22px;font-weight:700;margin:36px 0 10px">Frequently Asked Questions</h3>
 <div style="font-size:14px;color:#3f3f3f;margin:8px 0">
 <p style="margin:10px 0 2px"><strong>What is the difference between minimum order quantity and quantity step?</strong></p>
-<p style="margin:0 0 8px">The minimum is the smallest total quantity a customer may order. The step is the grid quantities must sit on. With a minimum of 6 and a step of 2 the allowed quantities are 6, 8, 10 and so on; with a step of 0.25 the shop sells in quarters of a unit.</p>
+<p style="margin:0 0 8px">The minimum quantity (min qty) is the smallest total quantity a customer may order. The step is the grid quantities must sit on. With a minimum of 6 and a step of 2 the allowed quantities are 6, 8, 10 and so on; with a step of 0.25 the shop sells in quarters of a unit.</p>
 <p style="margin:10px 0 2px"><strong>Can I set a minimum order quantity per product, variant or category in Odoo?</strong></p>
 <p style="margin:0 0 8px">Yes. The two fields exist on the product form, on public product categories and on the variant. A variant value overrides its product; a product value overrides its category; a category inherits from its nearest parent category that sets a value.</p>
 <p style="margin:10px 0 2px"><strong>Are decimal quantities such as 0.25 kg supported?</strong></p>
