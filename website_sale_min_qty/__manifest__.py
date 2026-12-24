@@ -2,7 +2,7 @@
 {
     "name": "Minimum Order Quantity & Purchase Steps for Odoo | Product, Category & Cart Rules",
     "version": "20.0.1.0.0",
-    "summary": "Set a minimum order quantity and quantity step per Odoo product, variant or category, enforced on the product page, in the cart and at checkout.",
+    "summary": "Set a min qty (minimum quantity) order rule and quantity step per Odoo product, variant or category, enforced on product page, cart and checkout.",
     "author": "ModForge",
     "license": "OPL-1",
     "category": "Website/Website",
